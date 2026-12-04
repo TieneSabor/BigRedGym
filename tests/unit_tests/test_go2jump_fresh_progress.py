@@ -7,7 +7,7 @@ from unittest.mock import Mock
 import pytest
 import torch
 
-from docs.plans.supplements.jump_controller import evaluate_checkpoint as evaluator
+from scripts import evaluate_go2jump as evaluator
 from docs.plans.supplements.jump_controller import train_fresh_progress as launcher
 from gym.utils.helpers import class_to_dict
 

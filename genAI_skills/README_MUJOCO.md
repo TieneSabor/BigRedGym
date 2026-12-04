@@ -886,7 +886,7 @@ a physical limit or isolate why coordination failed; defaults remain unchanged.
 For event-level study measurements (no automatic pass/fail thresholds):
 
 ```bash
-uv run --frozen python docs/plans/supplements/jump_controller/evaluate_checkpoint.py \
+uv run --frozen python scripts/evaluate_go2jump.py \
   --load_run <run-directory> --checkpoint <iteration> --device cpu \
   --replicas 4 --seed 17 --output /tmp/opencode/jump-evaluation.json
 ```

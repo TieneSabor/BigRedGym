@@ -10,7 +10,7 @@ from unittest.mock import Mock, call
 import pytest
 import torch
 
-from docs.plans.supplements.jump_controller import evaluate_checkpoint as evaluator
+from scripts import evaluate_go2jump as evaluator
 from docs.plans.supplements.jump_controller import train_launch_followup as launcher
 from gym.utils.helpers import class_to_dict
 from gym.utils.logging_and_saving.local_code_save_helper import (
