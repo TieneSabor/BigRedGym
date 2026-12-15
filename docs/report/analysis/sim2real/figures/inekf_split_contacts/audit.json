@@ -1,0 +1,402 @@
+{
+  "parameters": {
+    "gravity": 9.81,
+    "contact_threshold": 20.0,
+    "foot_radius": 0.022,
+    "gyroscope_noise": 0.01,
+    "accelerometer_noise": 0.1,
+    "gyroscope_bias_noise": 1e-05,
+    "accelerometer_bias_noise": 0.0001,
+    "contact_noise": 0.001,
+    "joint_position_covariance_scale": 0.001,
+    "contact_velocity_covariance": 0.001,
+    "initial_covariance_diagonal": 1.0,
+    "max_gap_s": 0.05,
+    "match_tolerance_s": 0.012,
+    "startup_s": 5.0,
+    "split_contact_augmentation": true
+  },
+  "clock": "t",
+  "urdf_sha256": "bdc3025ed710f451fa97c944a5255df863c726920f7e9a82abfb194a29df979f",
+  "inekf_revision": "6047ef98b8984ad041ce10849b351df17de4dfe8",
+  "onboard_covariance_available": false,
+  "runs": {
+    "2026-12-06_01-21-04": {
+      "lowstate": {
+        "nul_bytes": 0,
+        "invalid_timestamps": 0
+      },
+      "sport": {
+        "nul_bytes": 0,
+        "invalid_timestamps": 0,
+        "total_rows": 32410,
+        "invalid_core_rows": 2622,
+        "zero_foot_array_rows": 32410
+      },
+      "invalid_rows": 0,
+      "duplicate_ticks": 129,
+      "valid_input_rows": 66836,
+      "segments": 1,
+      "resets": [],
+      "host_dt_quantiles_s": {
+        "p01": 0.001131053800039581,
+        "p50": 0.001995551999982581,
+        "p99": 0.0031128771200144493
+      },
+      "tick_dt_quantiles_s": {
+        "p01": 0.001,
+        "p50": 0.002,
+        "p99": 0.003
+      },
+      "matched_samples": 27212
+    },
+    "2026-12-06_01-24-12": {
+      "lowstate": {
+        "nul_bytes": 0,
+        "invalid_timestamps": 0
+      },
+      "sport": {
+        "nul_bytes": 0,
+        "invalid_timestamps": 0,
+        "total_rows": 21886,
+        "invalid_core_rows": 10815,
+        "zero_foot_array_rows": 21886
+      },
+      "invalid_rows": 0,
+      "duplicate_ticks": 62,
+      "valid_input_rows": 43881,
+      "segments": 1,
+      "resets": [],
+      "host_dt_quantiles_s": {
+        "p01": 0.0012869652600750214,
+        "p50": 0.0020030039999880955,
+        "p99": 0.002828166360035311
+      },
+      "tick_dt_quantiles_s": {
+        "p01": 0.001,
+        "p50": 0.002,
+        "p99": 0.003
+      },
+      "matched_samples": 8496
+    },
+    "2026-12-06_01-31-42": {
+      "lowstate": {
+        "nul_bytes": 0,
+        "invalid_timestamps": 0
+      },
+      "sport": {
+        "nul_bytes": 0,
+        "invalid_timestamps": 0,
+        "total_rows": 37759,
+        "invalid_core_rows": 784,
+        "zero_foot_array_rows": 37759
+      },
+      "invalid_rows": 0,
+      "duplicate_ticks": 148,
+      "valid_input_rows": 84822,
+      "segments": 1,
+      "resets": [],
+      "host_dt_quantiles_s": {
+        "p01": 0.0011581355999851438,
+        "p50": 0.0020003670000505736,
+        "p99": 0.0029679900000246567
+      },
+      "tick_dt_quantiles_s": {
+        "p01": 0.001,
+        "p50": 0.002,
+        "p99": 0.003
+      },
+      "matched_samples": 34397
+    },
+    "2026-12-07_07-27-32": {
+      "lowstate": {
+        "nul_bytes": 0,
+        "invalid_timestamps": 0
+      },
+      "sport": {
+        "nul_bytes": 0,
+        "invalid_timestamps": 0,
+        "total_rows": 20508,
+        "invalid_core_rows": 389,
+        "zero_foot_array_rows": 20508
+      },
+      "invalid_rows": 0,
+      "duplicate_ticks": 116,
+      "valid_input_rows": 76724,
+      "segments": 1,
+      "resets": [],
+      "host_dt_quantiles_s": {
+        "p01": 6.49092000020346e-05,
+        "p50": 0.0019959889999938696,
+        "p99": 0.003893979739995588
+      },
+      "tick_dt_quantiles_s": {
+        "p01": 0.001,
+        "p50": 0.002,
+        "p99": 0.003
+      },
+      "matched_samples": 19978
+    },
+    "2026-12-07_07-31-43": {
+      "lowstate": {
+        "nul_bytes": 0,
+        "invalid_timestamps": 0
+      },
+      "sport": {
+        "nul_bytes": 0,
+        "invalid_timestamps": 0,
+        "total_rows": 22758,
+        "invalid_core_rows": 4055,
+        "zero_foot_array_rows": 22758
+      },
+      "invalid_rows": 0,
+      "duplicate_ticks": 159,
+      "valid_input_rows": 58560,
+      "segments": 1,
+      "resets": [],
+      "host_dt_quantiles_s": {
+        "p01": 3.507199999091881e-05,
+        "p50": 0.001979680000005146,
+        "p99": 0.006257683840001385
+      },
+      "tick_dt_quantiles_s": {
+        "p01": 0.001,
+        "p50": 0.002,
+        "p99": 0.003
+      },
+      "matched_samples": 16114
+    },
+    "2026-12-07_07-32-58": {
+      "lowstate": {
+        "nul_bytes": 0,
+        "invalid_timestamps": 0
+      },
+      "sport": {
+        "nul_bytes": 1647,
+        "invalid_timestamps": 0,
+        "total_rows": 15966,
+        "invalid_core_rows": 401,
+        "zero_foot_array_rows": 15966
+      },
+      "invalid_rows": 1,
+      "duplicate_ticks": 37,
+      "valid_input_rows": 36748,
+      "segments": 1,
+      "resets": [],
+      "host_dt_quantiles_s": {
+        "p01": 5.169659999637588e-05,
+        "p50": 0.0019963529999813545,
+        "p99": 0.004667767199982794
+      },
+      "tick_dt_quantiles_s": {
+        "p01": 0.001,
+        "p50": 0.002,
+        "p99": 0.003
+      },
+      "matched_samples": 12987
+    },
+    "2026-12-07_07-34-24": {
+      "lowstate": {
+        "nul_bytes": 0,
+        "invalid_timestamps": 0
+      },
+      "sport": {
+        "nul_bytes": 0,
+        "invalid_timestamps": 0,
+        "total_rows": 15743,
+        "invalid_core_rows": 380,
+        "zero_foot_array_rows": 15743
+      },
+      "invalid_rows": 0,
+      "duplicate_ticks": 35,
+      "valid_input_rows": 37192,
+      "segments": 1,
+      "resets": [],
+      "host_dt_quantiles_s": {
+        "p01": 3.900479999288109e-05,
+        "p50": 0.0019802559999675395,
+        "p99": 0.005272508800015883
+      },
+      "tick_dt_quantiles_s": {
+        "p01": 0.001,
+        "p50": 0.002,
+        "p99": 0.003
+      },
+      "matched_samples": 12780
+    },
+    "2026-12-07_07-35-50": {
+      "lowstate": {
+        "nul_bytes": 0,
+        "invalid_timestamps": 0
+      },
+      "sport": {
+        "nul_bytes": 0,
+        "invalid_timestamps": 0,
+        "total_rows": 47179,
+        "invalid_core_rows": 782,
+        "zero_foot_array_rows": 47179
+      },
+      "invalid_rows": 0,
+      "duplicate_ticks": 66,
+      "valid_input_rows": 99246,
+      "segments": 1,
+      "resets": [],
+      "host_dt_quantiles_s": {
+        "p01": 5.278207999026563e-05,
+        "p50": 0.001994240000044556,
+        "p99": 0.004709729279988988
+      },
+      "tick_dt_quantiles_s": {
+        "p01": 0.001,
+        "p50": 0.002,
+        "p99": 0.003
+      },
+      "matched_samples": 46255
+    },
+    "2026-12-07_08-05-28": {
+      "lowstate": {
+        "nul_bytes": 0,
+        "invalid_timestamps": 0
+      },
+      "sport": {
+        "nul_bytes": 0,
+        "invalid_timestamps": 0,
+        "total_rows": 17182,
+        "invalid_core_rows": 777,
+        "zero_foot_array_rows": 17182
+      },
+      "invalid_rows": 0,
+      "duplicate_ticks": 126,
+      "valid_input_rows": 42383,
+      "segments": 1,
+      "resets": [],
+      "host_dt_quantiles_s": {
+        "p01": 5.545854000615691e-05,
+        "p50": 0.0019987864999961857,
+        "p99": 0.00437258703998283
+      },
+      "tick_dt_quantiles_s": {
+        "p01": 0.001,
+        "p50": 0.002,
+        "p99": 0.003
+      },
+      "matched_samples": 13824
+    },
+    "2026-12-07_08-07-21": {
+      "lowstate": {
+        "nul_bytes": 0,
+        "invalid_timestamps": 0
+      },
+      "sport": {
+        "nul_bytes": 0,
+        "invalid_timestamps": 0,
+        "total_rows": 10319,
+        "invalid_core_rows": 390,
+        "zero_foot_array_rows": 10319
+      },
+      "invalid_rows": 0,
+      "duplicate_ticks": 35,
+      "valid_input_rows": 36065,
+      "segments": 1,
+      "resets": [],
+      "host_dt_quantiles_s": {
+        "p01": 3.264299999727882e-05,
+        "p50": 0.0019514760000163278,
+        "p99": 0.0069207162100059436
+      },
+      "tick_dt_quantiles_s": {
+        "p01": 0.001,
+        "p50": 0.002,
+        "p99": 0.003
+      },
+      "matched_samples": 7345
+    },
+    "2026-12-08_06-34-11": {
+      "lowstate": {
+        "nul_bytes": 2623,
+        "invalid_timestamps": 0
+      },
+      "sport": {
+        "nul_bytes": 0,
+        "invalid_timestamps": 0,
+        "total_rows": 19824,
+        "invalid_core_rows": 0,
+        "zero_foot_array_rows": 19824
+      },
+      "invalid_rows": 0,
+      "duplicate_ticks": 38,
+      "valid_input_rows": 46759,
+      "segments": 1,
+      "resets": [],
+      "host_dt_quantiles_s": {
+        "p01": 2.956800000220028e-05,
+        "p50": 0.001941344000002232,
+        "p99": 0.008045177600011756
+      },
+      "tick_dt_quantiles_s": {
+        "p01": 0.001,
+        "p50": 0.002,
+        "p99": 0.003
+      },
+      "matched_samples": 8009
+    },
+    "2026-12-08_06-35-48": {
+      "lowstate": {
+        "nul_bytes": 0,
+        "invalid_timestamps": 0
+      },
+      "sport": {
+        "nul_bytes": 0,
+        "invalid_timestamps": 0,
+        "total_rows": 35660,
+        "invalid_core_rows": 0,
+        "zero_foot_array_rows": 35660
+      },
+      "invalid_rows": 1,
+      "duplicate_ticks": 93,
+      "valid_input_rows": 74902,
+      "segments": 1,
+      "resets": [],
+      "host_dt_quantiles_s": {
+        "p01": 6.816000001208522e-05,
+        "p50": 0.00199468800002478,
+        "p99": 0.0029940160000023752
+      },
+      "tick_dt_quantiles_s": {
+        "p01": 0.001,
+        "p50": 0.002,
+        "p99": 0.003
+      },
+      "matched_samples": 35526
+    },
+    "2026-12-08_06-51-39": {
+      "lowstate": {
+        "nul_bytes": 0,
+        "invalid_timestamps": 0
+      },
+      "sport": {
+        "nul_bytes": 0,
+        "invalid_timestamps": 0,
+        "total_rows": 27433,
+        "invalid_core_rows": 0,
+        "zero_foot_array_rows": 27433
+      },
+      "invalid_rows": 1,
+      "duplicate_ticks": 80,
+      "valid_input_rows": 60072,
+      "segments": 1,
+      "resets": [],
+      "host_dt_quantiles_s": {
+        "p01": 3.8432000042121214e-05,
+        "p50": 0.0019831360000353015,
+        "p99": 0.005238275200008506
+      },
+      "tick_dt_quantiles_s": {
+        "p01": 0.001,
+        "p50": 0.002,
+        "p99": 0.003
+      },
+      "matched_samples": 27290
+    }
+  }
+}

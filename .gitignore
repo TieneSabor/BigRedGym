@@ -16,6 +16,8 @@ gym/wandb
 *.DS_Store
 *.zip
 *.npz
+*.csv
+*.csv.gz
 user/wandb_config.json
 *trajectories/
 
